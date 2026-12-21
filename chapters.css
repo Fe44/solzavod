@@ -1,0 +1,105 @@
+body.inside{--wine:#682d25;--ink:#302119;--sand:#eadbc5;--page-gap:clamp(55px,7vw,125px)}
+html body.inside main :is(#path,#news,#visit,#event,#quiz,#gallery)>small{display:none}
+html body.inside main .chapterIntro{display:grid;grid-template-columns:1.15fr 1fr;align-items:end;grid-column:1/-1;gap:6%;margin:0 0 clamp(32px,4vw,70px);width:100%;text-align:left}
+html body.inside main .chapterIntro h2,html body.inside main :is(.fieldnote,.afterStory,.archiveLeaf) h2{display:block;color:var(--ink);font:500 clamp(54px,6.6vw,118px)/.95 var(--display);letter-spacing:-.05em;margin:0}
+html body.inside main .chapterIntro h2 em{display:block;margin-left:10%;font:400 1.05em/1.1 var(--hand);color:#893e26;letter-spacing:0;text-transform:none}
+html body.inside main .chapterIntro p,html body.inside main :is(.archiveLeaf,.afterStory,.storyPreview,.wayCopy) p{font:450 clamp(16px,1.25vw,21px)/1.62 var(--sans);color:#584132;max-width:45ch;margin:0 0 7px}
+html body.inside main .chooseShelf{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:9px;margin:0 0 30px}
+html body.inside main .chooseShelf button{font:600 15px var(--sans);border-radius:40px;padding:13px 22px;background:#eadbc5;color:#583420;border:none;transition:background .38s,color .38s;cursor:pointer}
+html body.inside main .chooseShelf button:is([aria-pressed=true],:hover){background:var(--wine);color:#fff1d8}
+html body.inside main :is(#gallery .album button,#event .reserve-row)[hidden]{display:none!important}
+html body.inside main :is(.afterStory,.fieldnote,.archiveLeaf){width:90%;max-width:1440px;margin:var(--page-gap) auto;display:grid;grid-template-columns:1.05fr 1fr;background:#33231c;align-items:stretch;color:#fff4db;overflow:hidden;border-radius:0}
+html body.inside main .archiveLeaf{width:100%;grid-column:1/-1;background:var(--sand);color:var(--ink);margin-bottom:0}
+html body.inside main :is(.afterStory,.fieldnote,.archiveLeaf)>img{width:100%;height:100%;max-height:620px;object-fit:cover;min-height:320px;border-radius:0}
+html body.inside main :is(.afterStory,.fieldnote,.archiveLeaf)>div{padding:clamp(30px,5vw,90px);align-self:center}
+html body.inside main :is(.afterStory,.fieldnote,.archiveLeaf) :is(h2,h3){font:500 clamp(42px,4.6vw,85px)/.99 var(--display);color:inherit;margin:0 0 24px;letter-spacing:-.04em}
+html body.inside main :is(.afterStory,.fieldnote,.archiveLeaf) p{color:inherit;margin:18px 0 28px}
+html body.inside main :is(.fieldnote,.afterStory,.archiveLeaf,.feature,.split.story) a:is(.btn,:last-child),html body.inside main .travelRow a:not(:first-child){display:inline-flex;align-items:center;font:600 15px/1.4 var(--sans);padding:14px 21px;border-radius:30px;text-decoration:none;background:#f8e6c6;color:#4e2c1d;border:none}
+html body.inside main :is(.split.story,.archiveLeaf) a.btn,html body.inside main .travelRow a:not(:first-child){background:var(--wine);color:#fff2dd}
+html body.inside main .archiveLeaf a{display:block;font:600 15px var(--sans);margin-top:16px;text-decoration:none;color:#78351e}
+html body.inside main .archiveLeaf a:last-child{padding:0;background:transparent;color:#78351e}
+html body.inside main .past .feature{overflow:hidden}
+html body.inside main #rings .relics img{height:auto;aspect-ratio:4/3;object-fit:contain;border-radius:0}
+html body.inside main #timeline article:not([hidden]){background:#eee3d2;gap:0;align-items:center}
+html body.inside main #timeline article>div{padding:8%}
+html body.inside main #timeline article h3{font:500 clamp(36px,4vw,75px)/1 var(--display);margin-top:0}
+html body.inside main #gallery .album{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:auto;gap:clamp(15px,2.1vw,38px);height:auto;overflow:visible}
+html body.inside main #gallery .album button{display:block;position:relative;grid-area:auto;margin:0;width:100%;height:auto;aspect-ratio:1.08;overflow:hidden;border-radius:0;isolation:isolate;text-align:left;background:#37231c;padding:0}
+html body.inside main #gallery .album button:is(:first-child,.firstPrint){grid-column:span 2;aspect-ratio:auto;min-height:clamp(270px,30vw,500px)}
+html body.inside main #gallery .album button img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+html body.inside main #gallery .album button span{display:block;position:absolute;inset:auto 0 0;padding:24% 7% 7%;font:500 clamp(23px,2.2vw,41px)/1.04 var(--display);color:#fff5e3;background:linear-gradient(transparent,#1a100ad9);opacity:1;transform:none;z-index:2}
+html body.inside main #path .grid{display:grid;grid-template-columns:1fr;gap:30px}
+html body.inside main #path .card{display:grid;grid-template-columns:1fr 1fr;gap:0;padding:0;margin:0;align-items:stretch;background:#ebdfcc;border:none;overflow:hidden}
+html body.inside main #path .card:nth-child(2){background:#38251d;color:#fff2db}
+html body.inside main #path .card:nth-child(2) img{grid-area:1/2}
+html body.inside main #path .card img{width:100%;height:100%;aspect-ratio:1.44;object-fit:cover;margin:0}
+html body.inside main #path .wayCopy{align-self:center;padding:11%}
+html body.inside main #path .wayCopy :is(h3,p,span){color:inherit}
+html body.inside main :is(#path .wayCopy,#news .storyPreview) h3{font:500 clamp(38px,4.3vw,80px)/1 var(--display);letter-spacing:-.035em;margin:20px 0}
+html body.inside main :is(#path .wayCopy,#news .storyPreview) span{display:block;font:600 14px var(--sans);color:#9e4b2f}
+html body.inside main #path .card:nth-child(2) span{color:#f3ca96}
+html body.inside main #poll article{background:#e8d8bf;border-radius:0;padding:clamp(24px,5vw,88px)}
+html body.inside main #news .grid{display:grid;grid-template-columns:1fr 1fr;gap:4vw}
+html body.inside main #news .card{padding:0;margin:0;display:block;border:none;background:none}
+html body.inside main #news .card:first-child{grid-column:1/-1;display:grid;grid-template-columns:1.1fr 1fr;gap:5%;align-items:center;border-bottom:1px solid #bc9a7055;padding-bottom:4vw}
+html body.inside main #news .card img{margin:0 0 22px;width:100%;height:auto;aspect-ratio:1.55;object-fit:cover}
+html body.inside main #news .card:first-child img{margin:0;aspect-ratio:1.25}
+html body.inside main #news .card:not(:first-child) h3{font-size:clamp(34px,3vw,62px)}
+html body.inside main .split.story{max-width:1160px;width:86%;margin:var(--page-gap) auto}
+html body.inside main .split.story>div{max-width:850px;margin:auto}
+html body.inside main .split.story.readingRoom{display:grid;grid-template-columns:40% 1fr;align-items:start;gap:6%;max-width:1400px}
+.objectPlate{margin:0;position:sticky;top:110px}
+.objectPlate img{width:100%;height:auto;border-radius:0}
+.objectPlate figcaption{font:500 14px/1.5 var(--sans);margin-top:12px;color:#664534}
+html body.inside main .split.story .program{background:#eaddc7;padding:clamp(20px,4vw,60px);margin:35px 0}
+html body.inside main .split.story .program h2{font:500 clamp(38px,4vw,69px)/1 var(--display);margin-top:0}
+html body.inside main #event{row-gap:30px}
+html body.inside main #event .chapterIntro{margin-bottom:0}
+html body.inside main #event .chooseShelf{margin:0}
+html body.inside main #event .reserve-row:nth-of-type(even){background:#532922;color:#fff3dd}
+html body.inside main #event .reserve-row:nth-of-type(3n){background:#e8d7bf;color:#361e15}
+html body.inside main #event .reserve-row>:is(.reserve,.btn){color:inherit;border-color:currentColor}
+html body.inside main .travelRow{display:flex;flex-wrap:wrap;align-items:center;gap:20px;margin:0 0 30px}
+html body.inside main .travelRow a:first-child{font:500 clamp(26px,3.2vw,56px)/1 var(--display);color:#512b1f;text-decoration:none;margin-right:auto}
+html body.inside main #visit .tm-yandex{border-radius:0;overflow:hidden}
+html body.inside main #booking{background:#e8dbc4;padding:clamp(25px,4vw,60px);border-radius:0}
+html body.inside main #booking input{background:#fffaf0;border:1px solid #ab8a6355;padding:14px;border-radius:5px;color:#36251a}
+html body.inside main #booking button{background:#692f21;color:white;border:0;border-radius:34px}
+html body.inside main #quiz #score{font:500 25px var(--display);color:#742e1e}
+.quizMeter{display:flex;gap:7px;margin:14px 0 26px}
+.quizMeter i{height:4px;flex:1;background:#dac8ad;transition:background .5s}
+.quizMeter .filled{background:#874329}
+html body.inside main #quiz article:not([hidden]){background:#2f211b;border-radius:0}
+html body.inside main #quiz article button{border-radius:4px;text-align:left;transition:transform .35s}
+html body.inside main #quiz article button:hover{transform:translateX(3px)}
+@media(max-width:850px){
+html body.inside main :is(.chapterIntro,.afterStory,.fieldnote,.archiveLeaf,.split.story.readingRoom,#news .grid,#news .card:first-child,#path .card){grid-template-columns:1fr;gap:0}
+html body.inside main .chapterIntro h2{font-size:clamp(44px,11vw,72px);margin-bottom:20px}
+html body.inside main .chapterIntro h2 em{margin-left:5%}
+html body.inside main :is(.afterStory,.fieldnote,.archiveLeaf)>img{min-height:0;aspect-ratio:1.6;height:auto}
+html body.inside main .chooseShelf{gap:7px}
+html body.inside main .chooseShelf button{padding:10px 15px;font-size:13px}
+html body.inside main #path .card:nth-child(2) img{grid-area:auto}
+html body.inside main #path .wayCopy{padding:28px 7%}
+html body.inside main #news .card:first-child img{margin-bottom:22px}
+html body.inside main #news .grid{gap:32px}
+html body.inside main #gallery .album{grid-template-columns:1fr 1fr;gap:10px}
+html body.inside main #gallery .album button{aspect-ratio:.77}
+html body.inside main #gallery .album button span{font-size:clamp(18px,4.6vw,26px)}
+html body.inside main #gallery .album button:is(:first-child,.firstPrint){min-height:230px}
+.objectPlate{position:static;margin-bottom:32px}
+html body.inside main #visit .travelRow{gap:14px}
+html body.inside main #visit .travelRow a:first-child{width:100%}
+html body.inside main #visit .travelRow a:not(:first-child){padding:12px 14px;font-size:14px}
+}
+
+html body.inside main #rings .relics summary img{width:100%;height:auto!important;aspect-ratio:4/3;object-fit:contain;transform:none!important}
+html body.inside main #gallery .album{grid-auto-flow:row dense}
+@media(min-width:851px){
+html body.inside main #gallery .album:not(:has([hidden])) button:is(:nth-child(4),:nth-child(9)){grid-column:span 2;aspect-ratio:auto;min-height:clamp(270px,30vw,500px)}
+html body.inside main #gallery .album:has([hidden]) button.firstPrint{grid-column:auto;min-height:0;aspect-ratio:1.08}
+}
+@media(max-width:850px){
+html body.inside main #gallery .album:not(:has([hidden])) button:last-child{grid-column:span 2;aspect-ratio:1.62}
+}
+html body.inside main .split.story .program p:first-of-type:first-letter{font:inherit;float:none;padding:0;color:inherit}

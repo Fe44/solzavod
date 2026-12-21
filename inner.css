@@ -1,0 +1,134 @@
+body.inside>header{position:absolute;left:5%;right:5%;margin:auto;color:#fffaf0;border-color:#fff5}
+body.inside>header :is(.brand,.menuToggle,nav a:hover,nav a[aria-current]){color:inherit}
+.inside main>.crumb,.inside main>section:not(#event)>small:first-child,.inside .past small,.inside #path .card span{display:none}
+.inside main>.cover{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;position:relative;isolation:isolate;overflow:hidden;background:#35291d;color:#fffaf0;min-height:clamp(360px,53svh,700px);padding:145px max(6vw,(100vw - 1440px)/2) 5vw;margin:0;width:100%;max-width:none}
+.cover>img,.cover:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;border-radius:0}
+.cover:after{content:'';z-index:-1;background:linear-gradient(#130f09aa,transparent 52%,#160f08ac),linear-gradient(95deg,#2014077a,transparent)}
+.inside .cover h1{font:400 clamp(66px,8.7vw,160px)/.99 'Times New Roman',serif;letter-spacing:-.046em;color:inherit;margin:0;max-width:100%;text-wrap:balance}
+.inside .cover a{color:inherit;font:17px Georgia;margin-bottom:26px}
+.inside .cover:has(a) h1{font-size:clamp(55px,6.6vw,120px)}
+.cover .relic{position:absolute;right:9%;bottom:4%;width:min(27vw,39vh);aspect-ratio:1;background:url(artifacts.png) 50% 0/300% 200%;filter:drop-shadow(0 24px 18px #140b07a8);rotate:var(--tilt,0deg)}
+.cover:has(+#event) .relic{background-position:50% 100%}
+.inside main>section:is(#event,#news,#gallery,#path,#visit,#quiz,.story){margin:clamp(34px,5vw,95px) auto;width:88%;max-width:1440px;padding:0;background:none;color:var(--ink)}
+.inside main>.story.split{display:block;max-width:800px;font:21px/1.65 Georgia}
+.inside main>.story.split>div{padding:0}
+.inside main .story blockquote{margin:2em 0;padding:1em 0;border:solid #a5917155;border-width:1px 0;background:none;font:italic 1.3em/1.4 Georgia}
+.inside main :is(.card,.event,.album button,.reserve-row,#quiz article){border-radius:0;background:none;box-shadow:none;border:0;color:inherit}
+.inside main :is(.card,.album button,.event,#quiz article,.chapter) img{border-radius:0;transition:scale 1s,filter 1s}
+.inside main .grid{gap:3vw}
+.inside main .card{padding:0;line-height:1.55}
+.inside main .card img{width:100%;height:auto;aspect-ratio:1.35;object-fit:cover;margin:0 0 22px}
+.inside main :is(.event,.card,#quiz article) h3{font:400 clamp(29px,2.7vw,54px)/1.07 Georgia;letter-spacing:-.035em;margin:8px 0 15px}
+.inside main .reserve-row{padding:28px 0;border-bottom:1px solid #392e2033}
+.inside main #event>small{font:16px/1.4 "Segoe UI";letter-spacing:0;text-transform:none;color:#715b43}
+.inside main :is(.btn,.reserve,.reserve-row>.btn){border-radius:0;background:#392f20;color:#fffaf0;padding:15px 23px;font:500 16px 'Segoe UI';transition:background .4s}
+.inside main :is(.btn,.reserve):hover{background:#854a32}
+.inside main .album button{overflow:hidden;padding:0}
+.inside main .album button span{font:21px Georgia;color:white;background:linear-gradient(transparent,#140e09cb);padding:55px 20px 20px;position:absolute;bottom:0;left:0;width:100%;text-align:left}
+.inside main .album button{position:relative}
+.inside main .album button:hover img{scale:1.055}
+.inside main :is(.card,.event):hover img{filter:brightness(.85)}
+.inside #quiz article button:not(:disabled){border-radius:0}
+@media(min-width:901px){
+.inside main .album{display:grid;grid-template-columns:repeat(12,1fr);gap:22px}
+.inside main .album button:nth-child(n){grid-column:span 4;grid-row:auto;height:29vw}
+.inside main .album button:is(:nth-child(1),:nth-child(7)){grid-column:span 8}
+.inside main .album button img{width:100%;height:100%;object-fit:cover}
+}
+@media(max-width:900px){
+.inside main>.cover{padding:115px 6% 40px;min-height:350px}
+.inside .cover h1,.inside .cover:has(a) h1{font-size:clamp(39px,10.6vw,84px)}
+.inside main .grid{gap:36px}
+.inside .cover .relic{width:31vw;right:4%;bottom:22%}
+.inside main>.story.split{font-size:18px}
+}
+@media(prefers-reduced-motion:no-preference){
+@view-transition{navigation:auto}
+::view-transition-group(root){animation-duration:.52s}
+.cover>img{animation:land 2.2s cubic-bezier(.15,.71,.18,1)}
+.cover h1{animation:rise 1.25s cubic-bezier(.15,.71,.18,1)}
+.relic{transition:rotate .32s ease-out}
+@keyframes land{from{transform:scale(1.13)}}
+@keyframes rise{from{opacity:0;clip-path:inset(0 0 100%);transform:translateY(38px)}to{opacity:1;clip-path:inset(-12%)}}
+}
+
+.inside #quiz #score{color:#784227}
+.inside main #quiz article button:not(.bad):not(.good):not(:hover):not(:disabled){background:#e8dfce}
+.inside main #quiz article button:not(:disabled):hover{background:#463621;color:white}
+.inside main #quiz article img{object-fit:cover}
+.inside main .album button span{font-size:clamp(16px,1.45vw,22px)}
+/* Opening frame and shared typography */
+body main>.hero aside.landscape-bars{bottom:42px}
+body main>.hero aside button.pause-landscape:not(:focus-visible),body main #objects .words button.motion:not(:focus-visible){position:absolute!important;width:1px!important;height:1px!important;clip-path:inset(50%);overflow:hidden;white-space:nowrap;pointer-events:none;padding:0!important;margin:0!important;border:none}
+body main>.hero aside button.pause-landscape:focus-visible{position:absolute;bottom:15px;right:0}
+body main #objects .words .controls{align-self:center}
+body.inside>header{border:0;max-width:none;padding-top:27px}
+body.inside>header .brand{font-size:0;gap:0}
+body.inside>header .brand svg{width:53px;height:53px;stroke-width:1.35}
+@media(min-width:901px){
+body.inside>header .brand{position:absolute;left:50%;transform:translateX(-50%)}
+body.inside>header nav#primary{display:flex;width:100%;gap:clamp(16px,2.1vw,48px);font-size:clamp(14px,1.14vw,21px)}
+body.inside>header nav#primary a:nth-child(5){margin-left:auto}
+}
+body.inside{background:#f8f6ef}
+body.inside main>.cover{min-height:clamp(480px,74svh,990px);padding:150px 5% clamp(40px,6svh,90px);background:#201c16}
+body.inside main>.cover:after{background:linear-gradient(180deg,#0d0b09d9,#160f0817 42%,#170e081c 53%,#110c09e0),linear-gradient(105deg,#150d093d,transparent 70%)}
+body.inside .cover>img{filter:saturate(.88) contrast(1.07) sepia(.17);animation:none;transition:opacity 1.65s ease-in-out,transform 9.5s linear;transform:scale(1.01);opacity:0}
+body.inside .cover>img.lit{opacity:1;transform:scale(1.085)}
+body.inside .cover h1{font:400 var(--headline,10vw)/.95 'Times New Roman',serif;letter-spacing:-.055em;text-transform:uppercase;max-width:100%;text-wrap:balance;color:#fff9eb;margin-left:-.035em;position:relative;z-index:2}
+body.inside .cover:has(a) h1{font-size:clamp(42px,6.6vw,112px);text-transform:none;line-height:1;max-width:18ch}
+body.inside .cover:has(a){min-height:clamp(430px,65svh,900px)}
+body.inside .cover a{display:inline-block;color:#ffe4b9;font:italic clamp(18px,2vw,34px)/1.2 Georgia;text-decoration:none}
+body.inside .cover .relic{right:6%;bottom:7%;width:min(27vw,43svh);filter:drop-shadow(4px 24px 18px #12080375)}
+body.inside .cover .chapter-lines{position:absolute;right:5%;top:26%;display:flex;gap:6px;align-items:center}
+.chapter-lines i{width:clamp(20px,3vw,54px);height:2px;background:#fff5;transition:background .9s}
+.chapter-lines i.on{background:#fff8df}
+body.inside .cover button.silent{position:absolute;top:24%;left:5%;padding:10px 18px;background:#211911;color:white;clip-path:inset(50%)}
+body.inside .cover button.silent:focus-visible{clip-path:none}
+body.inside main :is(.chapter h2,.tm h2,#path h2,.card h3,.event h3,#quiz h3){font-family:'Times New Roman',serif;font-weight:400;letter-spacing:-.041em;line-height:1.02;text-wrap:balance}
+body.inside main .chapter h2{font-size:clamp(42px,5vw,97px)}
+body.inside main .chapter img{transform:none;rotate:none;box-shadow:none;padding:0}
+body.inside main .chapter figure{transform:none;rotate:none;background:none;box-shadow:none;padding:0}
+body.inside main .card img{aspect-ratio:1.08;object-fit:cover}
+body.inside main .card h3,body.inside main .event h3{font-size:clamp(32px,3.2vw,62px)}
+body.inside main .card{transition:translate .55s,color .4s}
+body.inside main .card:hover{translate:0 -6px;color:#764429}
+body.inside main .card span{font:italic 17px Georgia;letter-spacing:0;color:#7e5338}
+body.inside main #event .event img{height:clamp(150px,14vw,245px);object-fit:cover}
+body.inside main .reserve-row .event strong{font:italic 22px/1.35 Georgia;color:#74472f}
+body.inside main .reserve-row .reserve,body.inside main .story .reserve,body.inside main .btn{font:400 17px 'Segoe UI';background:#28211b;color:#fff6e3;border:none;border-radius:0;transition:background .4s}
+body.inside main .reserve-row .reserve:hover,body.inside main .btn:hover{background:#77472e}
+body.inside main>.story.split{max-width:750px;font:clamp(19px,1.65vw,26px)/1.65 Georgia}
+body.inside main>.story.split>div>p:first-of-type:first-letter{float:left;font:normal 3.35em/.8 Georgia;color:#794328;padding:8px 10px 0 0}
+body.inside main #quiz article h3{font-size:clamp(33px,3.8vw,72px)}
+body.inside main #quiz article button{transition:background .28s,color .28s}
+body.inside main .tm-yandex{border-radius:0}
+body.inside main .album button span{font:italic clamp(18px,1.65vw,30px)/1.2 Georgia}
+@media(min-width:901px){
+body.inside main .grid>.card:nth-child(3n+2){margin-top:5vw}
+body.inside main .grid{align-items:start}
+}
+@media(max-width:900px){
+body.inside>header{padding-top:17px}
+body.inside>header .brand{font:26px Georgia;gap:9px}
+body.inside>header .brand svg{width:39px;height:39px}
+body.inside>header .menuToggle{font-size:0;width:48px;height:40px;padding:8px;display:grid;align-content:center;gap:7px}
+body.inside>header .menuToggle:before,body.inside>header .menuToggle:after{content:'';height:1px;width:30px;background:currentColor}
+body.inside main>.cover,body.inside main>.cover:has(a){min-height:clamp(390px,63svh,700px);padding:130px 5% 38px}
+body.inside .cover:has(a) h1{font-size:clamp(35px,8.7vw,74px);max-width:100%}
+body.inside .cover .relic{bottom:27%;width:min(39vw,28svh)}
+body.inside main .reserve-row .event strong{font-size:18px}
+body.inside main #event .event img{height:115px}
+body.inside main .album button span{font-size:16px;padding:32px 12px 12px}
+}
+@media(prefers-reduced-motion:no-preference){
+body.inside main>.cover h1{animation:titleIn 1.25s cubic-bezier(.15,.7,.2,1) both}
+@keyframes titleIn{from{clip-path:inset(0 0 100%);translate:0 45px;opacity:.1}to{clip-path:inset(-20%);translate:0;opacity:1}}
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:pageAway .4s ease both}
+::view-transition-new(root){animation:pageReveal .68s cubic-bezier(.16,.76,.26,1) both}
+@keyframes pageAway{to{opacity:0;scale:.99}}
+@keyframes pageReveal{from{opacity:0;translate:0 24px}}
+body.inside dialog[open]{animation:pageReveal .48s both}
+}
+@media(prefers-reduced-motion:reduce){body.inside .cover>img.lit{transition:none;transform:none}}

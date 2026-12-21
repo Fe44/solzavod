@@ -1,0 +1,63 @@
+html body main .glass{isolation:isolate;--edge:var(--divide,48%)}
+html body main .glass:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,#1d110bc9,transparent 36%);z-index:1}
+html body main .glass span{position:absolute;z-index:2;top:auto;bottom:6%;padding:0;background:none;color:#fff4de;font:500 clamp(26px,3.8vw,72px)/1.1 var(--display);letter-spacing:-.03em;text-shadow:0 2px 14px #2b190d88;pointer-events:none}
+html body main .glass span:first-of-type{left:4%}
+html body main .glass span:last-of-type{right:4%}
+html body main .glass i{z-index:3;pointer-events:none;background:#fff2d990;width:1px}
+html body main .glass i:before{content:'';width:48px;height:48px;border:0;background:radial-gradient(circle,#9c633a 0 11%,#fdf1db 13% 54%,#fff5de77 56% 69%,transparent 71%);box-shadow:0 5px 22px #26150955}
+html body main .glass input{z-index:5}
+@media(max-width:650px){html body main .glass span{font-size:clamp(17px,5.25vw,30px)}html body main .glass i:before{width:37px;height:37px}}
+html body header.floatingBar{position:fixed!important;top:10px!important;left:50%!important;right:auto!important;transform:translateX(-50%)!important;translate:none!important;width:min(94vw,1300px)!important;margin:0!important;padding:10px 24px!important;border-radius:20px!important;background:#241912f2!important;color:#fff0d9!important;box-shadow:0 9px 36px #160d0929;z-index:90;backdrop-filter:blur(15px)}
+html body header.floatingBar :is(a,button,.brand,#primary a){color:#fff1d9!important}
+html body header.floatingBar .brand svg{height:36px;width:36px}
+html body header.floatingBar #primary a[aria-current=page]{color:#e9ba84!important}
+@media(max-width:1000px){html body header.floatingBar #primary{background:#281c17!important}html body header.floatingBar{padding:10px 16px!important}}
+html body #gallery dialog[open]{margin:0;position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#191411fa;color:#fcebd3;padding:4vh 5vw;border:0;border-radius:0;display:grid;grid-template-rows:minmax(0,1fr) auto auto;gap:14px;align-items:center}
+html body #gallery dialog img{width:100%;height:100%;max-height:100%;object-fit:contain;touch-action:pan-y pinch-zoom}
+html body #gallery dialog p{margin:0 auto;text-align:center;max-width:65ch;color:#fff0d7;font:500 clamp(18px,1.7vw,32px)/1.2 var(--display)}
+html body #gallery dialog .photoControls{display:flex;justify-content:center;align-items:center;gap:20px;color:#dab989}
+html body #gallery dialog .photoControls button{position:static;width:auto;height:auto;background:#473529;border:none;border-radius:28px;padding:12px 20px;font:550 14px var(--sans);color:#fff4e0}
+html body #gallery dialog>button{z-index:3}
+html body main .albumHistory{margin:5vw auto;max-width:950px;background:#39261d;color:#fff0d9;padding:clamp(26px,5vw,85px);grid-column:1/-1}
+html body main .albumHistory h3{color:inherit;font:500 clamp(36px,4.6vw,78px)/1 var(--display);margin:0 0 24px}
+html body main .albumHistory p{font:450 17px/1.7 var(--sans);color:#ffebd4;max-width:62ch}
+html body main .albumHistory a{color:#eac18a;font:600 15px var(--sans)}
+html body main #event .event .posterType{position:absolute;right:6%;top:18px;font:400 clamp(22px,2.1vw,38px) var(--hand);color:#ffeac4}
+html body main #event .event strong{isolation:isolate}
+html body main #event .event strong:first-line{letter-spacing:-.05em}
+@media(prefers-reduced-motion:no-preference){html body .hero img.landscape{transition:opacity 2s ease-in-out!important}html body .cover>img{transition:opacity 1.8s ease-in-out!important}}
+
+html body.inside #about .photoMap{position:relative;width:100%;aspect-ratio:700/394}
+html body.inside #about .photoMap img{width:100%;height:100%;object-fit:fill;display:block;margin:0}
+html body.inside #about .photoMap button{position:absolute;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:#fff1d9;color:#452317;box-shadow:0 0 0 6px #fff2da47;cursor:pointer;font:600 16px var(--sans);padding:0}
+html body.inside #about .photoMap button[aria-pressed=true]{background:#722f1b;color:white}
+html body.inside #about figure figcaption{display:block;position:static;padding:18px 0;color:#482717;background:none;font:450 16px/1.5 var(--sans)}
+html body.inside #about figure figcaption strong{display:block;font:500 27px var(--display);margin-bottom:6px}
+.albumHistory details{margin-top:32px}
+.albumHistory summary{cursor:pointer;color:#f9d6a7;font:500 26px var(--display)}
+html{scroll-padding-top:88px}
+html body.inside main .glass span,html body.edition main .glass span{transition:opacity .28s}
+html body .inspect3d{touch-action:none}
+html body #booking #saved-ticket:after,html body #reservation #saved-ticket:after{display:none!important}
+@media(max-width:600px){html body #gallery dialog .photoControls{gap:10px}html body #gallery dialog .photoControls button{padding:10px 15px}}
+
+
+html body.inside main #event .event .emblemPrint{display:grid;place-items:center;position:absolute;top:15px;right:5%;color:#fff3ce;filter:drop-shadow(0 1px 5px #341904);width:40px;height:40px;z-index:2}
+html body.inside main #event .reserve-row>:is(.reserve,.btn){color:#42271b;background:#ffedc9}
+html body.inside main #event .reserve-row>:is(.reserve,.btn):hover{background:#e8c091;color:#2c1b15}
+@media(max-width:500px){html body.inside main #event .event .emblemPrint svg{width:30px}}
+
+html body main .eraPhoto{position:relative;overflow:hidden;isolation:isolate;width:100%;height:clamp(300px,45vw,690px);border-radius:10px;touch-action:pan-y pinch-zoom;cursor:pointer;background:#483224}
+html body main .eraPhoto img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.035);transition:opacity .85s ease,transform 1.15s ease;pointer-events:none}
+html body main .eraPhoto img.eraActive{opacity:1;transform:none}
+html body main .eraSwitch{display:flex;align-items:center;justify-content:center;gap:clamp(12px,2.4vw,36px);margin:24px auto 0}
+html body main .eraSwitch button{font:500 clamp(23px,2.6vw,48px)/1.15 var(--display);background:#e8dcc8;color:#593826;padding:12px 26px;cursor:pointer;border-radius:50px;letter-spacing:-.02em;transition:background .35s,color .35s}
+html body main .eraSwitch button[aria-pressed=true]{background:#632e23;color:#fff4db}
+html body main .eraSwitch svg{width:46px;height:46px;color:#995432;flex:none}
+@media(max-width:600px){html body main .eraSwitch{gap:9px;margin-top:16px}html body main .eraSwitch button{font-size:clamp(16px,5.3vw,26px);padding:11px 3vw}html body main .eraSwitch svg{width:30px;height:30px}html body main .eraPhoto{height:auto;aspect-ratio:1.15}}
+@media(prefers-reduced-motion:reduce){html body main .eraPhoto img{transition:none}}
+
+html body.inside>header.floatingBar{box-sizing:border-box;max-width:1300px;min-height:60px}
+html body.inside>header.floatingBar .brand svg{width:36px;height:36px}
+html body.inside>header.floatingBar #primary a[aria-current=page]{color:#ffcb8c!important}
+@media(max-width:1000px){html body.inside>header.floatingBar nav#primary{width:100%;left:0;right:0;top:calc(100% + 6px);border-radius:16px}}

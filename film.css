@@ -1,0 +1,92 @@
+body:has(main>.hero){--cream:#f7f4ec;background:#f7f4ec}
+body:has(main>.hero)>header{border:0;width:90%;max-width:none;align-items:center;padding-top:27px}
+body:has(main>.hero)>header .brand{font-size:0;gap:0}
+body:has(main>.hero)>header .brand svg{width:53px;height:53px;stroke-width:1.35}
+@media(min-width:901px){
+body:has(main>.hero)>header .brand{position:absolute;left:50%;transform:translateX(-50%)}
+body:has(main>.hero)>header nav#primary{display:flex;width:100%;gap:clamp(16px,2.1vw,48px);font-size:clamp(14px,1.14vw,21px)}
+body:has(main>.hero)>header nav#primary a:nth-child(5){margin-left:auto}
+}
+body main>.hero{display:flex;align-items:stretch;min-height:max(660px,100svh);padding:0 5vw 0;isolation:isolate;overflow:hidden}
+body main>.hero:after{background:linear-gradient(180deg,#100e0cd9,#19120c20 42%,#110f0d12 52%,#100c09e8 100%),linear-gradient(100deg,#19100bbb,transparent 58%);z-index:0}
+body main>.hero>img.landscape{filter:saturate(.89) contrast(1.09) sepia(.17);object-position:55% 52%;z-index:-1}
+body main>.hero>div{display:flex;flex-direction:column;align-items:flex-start;max-width:none;width:100%;padding:clamp(145px,21svh,290px) 0 90px;position:relative;z-index:1;animation:none}
+body main>.hero h1{order:4;align-self:center;font:400 15.1vw/.9 'Times New Roman',serif;color:#fff9eb;margin:0 -.05em 0;letter-spacing:-.055em;text-transform:uppercase;white-space:nowrap;transform-origin:center;scale:var(--fit,1) 1}
+body main>.hero em{order:3;align-self:flex-end;margin:auto 0 10px;color:#ffe5be;font:italic clamp(34px,3.8vw,95px)/1.12 Georgia,serif;letter-spacing:-.035em}
+body main>.hero p{order:1;font:400 clamp(17px,1.48vw,25px)/1.43 "Segoe UI",sans-serif;max-width:31ch;margin:0 0 24px;color:#fff8ed;text-wrap:pretty;text-shadow:0 1px 14px #1c120f66}
+body main>.hero .btn,body main>.hero .btn:hover{order:2;font:500 clamp(15px,1.14vw,20px)/1.3 "Segoe UI",sans-serif;gap:14px;margin-bottom:50px;flex-direction:row-reverse;color:#fff2db}
+body main>.hero .route-arrow{width:38px;height:38px}
+body main>.hero .route-arrow svg{width:22px;rotate:90deg}
+body main>.hero .also{left:5vw;bottom:32px;font-size:19px;z-index:3}
+body main>.hero aside.landscape-bars{right:5vw;bottom:23px;z-index:3}
+body main #objects{background:radial-gradient(ellipse at 75% 50%,#eae2d4 0%,#f8f6ef 54%,#faf9f4);min-height:96svh}
+body main #objects .words h2{font:400 clamp(46px,5.25vw,110px)/.98 'Times New Roman',serif;letter-spacing:-.045em;text-transform:uppercase;margin:0 0 24px}
+body main #objects .words h2 em{font:italic 1.02em/1 Georgia;text-transform:lowercase;letter-spacing:-.056em;color:#78442c}
+body main #objects .words p{font-size:clamp(16px,1.22vw,21px);line-height:1.5;max-width:28ch}
+#objects .wheel:before,#objects .wheel:after{border:none}
+#objects .wheel .pivot small{display:none}
+#objects .wheel .pivot strong{font:italic clamp(21px,2.2vw,40px)/1.04 Georgia;letter-spacing:-.04em}
+#objects .wheel .pivot{width:33%}
+#objects .wheel .relic .artifact{filter:drop-shadow(3px 14px 10px #422b1729)}
+#objects .wheel .relic:hover .artifact{filter:drop-shadow(7px 21px 13px #32170440)}
+#objects .story{background:#211b17;box-shadow:0 25px 55px #4e291525;border-radius:0}
+#objects .story h3{font-family:'Times New Roman',serif;font-size:clamp(38px,4vw,70px);letter-spacing:-.04em}
+#objects .story p{min-height:0;line-height:1.6}
+#objects .story .controls{border-top:1px solid #fff3;padding-top:12px}
+#objects .inspect3d canvas{filter:drop-shadow(8px 26px 17px #2c180e38)}
+body main .journal #kovda{position:relative;isolation:isolate;background:#191b16;color:#fff7eb;min-height:74svh;width:100vw;margin:0 calc(50% - 50vw) 6vw;display:flex;align-items:center;padding:9vw 6vw;overflow:hidden}
+body main .journal #kovda .scene{position:absolute;inset:0;z-index:-1;width:100%;height:100%;min-height:0;border-radius:0;overflow:hidden}
+body main .journal #kovda .scene img{object-fit:cover;width:100%;height:100%;filter:sepia(.26) saturate(.72);scale:1.15;translate:0 var(--river,0px)}
+body main .journal #kovda .scene:after{background:linear-gradient(90deg,#120f0af2 0%,#160f08ae 38%,#21180d30 88%),linear-gradient(0deg,#18140fc7,transparent 65%)}
+body main .journal #kovda .scene>div,#kovda small{display:none}
+body main .journal #kovda .sidepaper{margin:0;padding:0;max-width:560px;color:inherit}
+body main .journal #kovda h2{font:400 clamp(55px,7vw,135px)/.98 'Times New Roman',serif;letter-spacing:-.05em;color:inherit;margin:0 0 32px;text-wrap:balance}
+body main .journal #kovda p{color:#f3ecdf;line-height:1.55;max-width:36ch}
+body main .journal #kovda .sidepaper a{color:#ffe0ae}
+@media(max-width:900px){
+body:has(main>.hero)>header{padding-top:17px}
+body:has(main>.hero)>header .brand{font:26px Georgia;gap:9px}
+body:has(main>.hero)>header .brand svg{width:39px;height:39px}
+body:has(main>.hero)>header .menuToggle{font-size:0;width:48px;height:40px;padding:8px;display:grid;align-content:center;gap:7px}
+body:has(main>.hero)>header .menuToggle:before,body:has(main>.hero)>header .menuToggle:after{content:'';height:1px;width:30px;background:currentColor}
+body main>.hero{min-height:max(590px,94svh)}
+body main>.hero>div{padding:clamp(122px,19svh,200px) 0 91px}
+body main>.hero p{font-size:clamp(16px,3.5vw,20px);max-width:28ch;margin-bottom:15px}
+body main>.hero em{font-size:clamp(25px,6.1vw,48px);margin-bottom:13px}
+body main>.hero h1{font-size:16vw}
+body main>.hero .also{font-size:16px;bottom:32px;gap:7px}
+body main>.hero .also svg{width:28px}
+body main>.hero:after{background:linear-gradient(#130e0bce,#120d097d 35%,#1b140f28 55%,#140d08eb 98%),linear-gradient(100deg,#170e094f,transparent 70%)}
+body main .journal #kovda{min-height:68svh;padding-block:90px}
+body main .journal #kovda .scene:after{background:linear-gradient(50deg,#110d09e6 12%,#15110b95 60%,transparent)}
+}
+@media(max-width:850px){
+body main #objects{min-height:0;padding:52px 5% 38px;gap:18px}
+body main #objects .words{width:100%;text-align:left;justify-self:center;display:grid;grid-template-columns:1fr auto;align-items:end;column-gap:5px}
+body main #objects .words h2{font-size:clamp(39px,9vw,66px);margin:0}
+body main #objects .words p{font-size:15px;margin:17px 0 0;grid-column:1/3;max-width:34ch}
+body main #objects .words .controls{grid-area:1/2;margin:0;align-items:center;justify-content:end;gap:4px;flex-wrap:wrap;width:100px}
+body main #objects .words .controls button[data-step]{width:45px;height:33px}
+body main #objects .words .controls svg{width:38px}
+body main #objects .motion{font-size:13px}
+body main #objects.open .words{display:none}
+body main #objects.open{padding:18px 5% 35px}
+#objects .wheel .pivot strong{font-size:clamp(17px,4.2vw,24px)}
+#objects .wheel .pivot{width:34%}
+#objects.open .story{width:100%;max-width:500px}
+}
+@media(prefers-reduced-motion:no-preference){
+body main>.hero h1{animation:titleIn 1.5s cubic-bezier(.15,.7,.2,1) both}
+body main>.hero em,body main>.hero p,body main>.hero .btn{animation:softIn 1.2s .15s both}
+@keyframes titleIn{from{clip-path:inset(0 0 100%);translate:0 65px;opacity:.1}to{clip-path:inset(-20%);translate:0;opacity:1}}
+@keyframes softIn{from{opacity:0;translate:0 18px}to{opacity:1;translate:0}}
+}
+body main .journal #kovda .sidepaper{width:100%;min-width:0;flex:0 1 540px}
+body main .journal #kovda .sidepaper h2{width:100%;max-width:10em;white-space:normal;line-height:1.04;font-size:clamp(38px,8.2vw,106px)}
+body main .journal #kovda .sidepaper p{font-size:clamp(17px,1.48vw,25px)}
+body main .journal #kovda .scene img{object-position:center 63%}
+#objects .relic:after{display:none}
+#objects .inspect3d{overflow:clip;overflow-clip-margin:28px}
+body main>.hero h1{pointer-events:none}
+@media(min-width:851px){#objects .inspect3d{overflow:visible}}
+@media(max-width:500px){body main>.hero .also{font-size:15px}body main>.hero .also svg{width:21px}}

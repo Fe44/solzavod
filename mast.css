@@ -1,0 +1,130 @@
+
+html body>header:has(nav#primary){left:0!important;right:0!important;top:0!important;width:100%!important;max-width:none!important;box-sizing:border-box!important;transform:none!important;translate:none!important;border-radius:0!important;margin:0!important;padding:0 4vw!important;height:74px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:3vw!important;}
+html body>header:has(nav#primary).floatingBar,html body>header:has(nav#primary):is(body.inside>header){background:#291e18fa!important;box-shadow:0 4px 20px #21120712!important;}
+html body>header:has(nav#primary) .brand{position:static!important;transform:none!important;translate:none!important;display:flex!important;align-items:center!important;gap:10px!important;font:500 clamp(26px,2.25vw,38px)/1 var(--display,Georgia)!important;letter-spacing:-.045em!important;width:auto!important;white-space:nowrap!important;margin:0!important;padding:0!important;}
+html body>header:has(nav#primary) .brand svg{width:36px!important;height:36px!important;}
+@media(min-width:1001px){
+html body>header:has(nav#primary) .menuToggle,html body>header:has(nav#primary) nav#primary a:first-child{display:none!important;}
+html body>header:has(nav#primary) nav#primary{position:static!important;display:flex!important;flex-flow:row nowrap!important;align-items:center!important;justify-content:space-between!important;width:min(66vw,1060px)!important;margin:0!important;padding:0!important;gap:0!important;visibility:visible!important;opacity:1!important;transform:none!important;background:transparent!important;}
+html body>header:has(nav#primary) nav#primary a{margin:0!important;padding:10px 0!important;white-space:nowrap!important;font-size:clamp(14px,1.08vw,18px)!important;font-weight:550!important;letter-spacing:-.02em!important;order:0!important;}
+html body>header:has(nav#primary) nav#primary a:nth-child(7){order:2!important;background:#efdec3!important;color:#312117!important;padding:12px 1.3vw!important;border-radius:30px!important;}
+html body>header:has(nav#primary) nav#primary a:nth-child(7):hover{background:#fff4df!important;}
+html body>header:has(nav#primary).floatingBar nav#primary a[aria-current]:not(:nth-child(7)),html body>header:has(nav#primary).floatingBar nav#primary a:hover:not(:nth-child(7)){color:#efbd84!important;}
+}
+@media(max-width:1000px){
+html body>header:has(nav#primary){height:62px!important;padding:0 5vw!important;}
+html body>header:has(nav#primary) .brand svg{width:29px!important;height:29px!important;}
+html body>header:has(nav#primary) .menuToggle{display:block!important;position:static!important;margin:0!important;}
+html body>header:has(nav#primary) .menuToggle[aria-expanded=false]~nav#primary{display:none!important;}
+html body>header:has(nav#primary) .menuToggle[aria-expanded=true]~nav#primary{display:grid!important;grid-template-columns:1fr!important;position:absolute!important;top:100%!important;left:0!important;width:100%!important;box-sizing:border-box!important;padding:12px 5vw 24px!important;background:#291e18!important;gap:0!important;max-height:calc(100dvh - 62px)!important;overflow:auto!important;transform:none!important;opacity:1!important;visibility:visible!important;}
+html body>header:has(nav#primary) nav#primary a{color:#fff1d9!important;margin:0!important;padding:10px 0!important;font-size:17px!important;}
+}
+
+@media(max-width:1000px){
+html body>header:has(nav#primary) button.menuToggle[aria-expanded]{font-size:15px!important;width:auto!important;min-width:76px!important;padding:0 6px!important;white-space:nowrap!important;background:transparent!important;color:inherit!important;transform:none!important;}
+html body>header:has(nav#primary) button.menuToggle[aria-expanded]::before,html body>header:has(nav#primary) button.menuToggle[aria-expanded]::after{display:none!important;}
+html body>header:has(nav#primary) nav#primary{border-radius:0!important;}
+}
+
+html body main .eraSwitch{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);max-width:740px;gap:clamp(6px,2vw,28px)}
+html body main .eraSwitch button{width:100%;min-width:0;padding:0 3px;height:clamp(44px,5vw,68px);font-size:clamp(14px,4.2vw,34px);white-space:nowrap}
+html body main .eraSwitch svg{width:clamp(22px,6vw,42px);height:auto}
+html body main .eraSwitch button:focus:not(:focus-visible){outline:none}
+html body main .eraSwitch button:focus-visible{outline:2px solid #995432;outline-offset:4px}
+
+/* Shared page edges */
+body{--page-edge:5vw}
+html body>header:has(nav#primary),html body footer#contact.simpleFoot,
+html body main>section:is(#timeline,#path,#gallery,#news,#visit,#quiz,.split,#objects,.cover,#event),
+html body main>.links-strip{
+ box-sizing:border-box!important;width:100%!important;max-width:none!important;margin-inline:0!important;padding-inline:var(--page-edge)!important;
+}
+html body main>:is(.journal,.bothBanks,.fieldnote,.afterStory,#poll),
+html body main>:is(#timeline,#path,#gallery,#news,#visit,#quiz):not(section){
+ box-sizing:border-box!important;width:calc(100% - 2 * var(--page-edge))!important;max-width:none!important;margin-inline:auto!important;
+}
+html body main>:is(.journal,.bothBanks,.fieldnote,.afterStory){padding-inline:0!important}
+
+html body main .journal #kovda.coverstory{width:calc(100% + 2 * var(--page-edge))!important;margin-inline:calc(-1 * var(--page-edge))!important;padding-inline:var(--page-edge)!important;box-sizing:border-box!important}
+html body footer#contact.simpleFoot :is(.footTop,.footBase){max-width:none!important}
+
+body{--section-space:clamp(40px,5vw,80px);--heading-space:clamp(20px,2vw,32px)}
+html body main>:is(section,.journal,.fieldnote,.afterStory):not(.hero,.cover,#objects),
+html body main>.journal>:is(#finds,.bothBanks,.journalhead,.feature,#weekend,#about,.about,.rings,.chapter,#rings,#chapter){
+ margin-block:var(--section-space) 0!important;
+}
+html body main>.journal,html body main>.journal>#kovda,
+html body main>.journal>:is(#salt-day,#meetings,.fieldNotes,.datestrip){margin-block:0!important}
+html body main>.journal>.journalhead{padding-bottom:var(--heading-space)!important}
+html body main>#objects{padding-block:var(--section-space)!important}
+html body main>.journal>#kovda{padding-block:var(--section-space)!important}
+html body footer#contact.simpleFoot{margin-top:var(--section-space)!important}
+html body main>section.albumHistory{
+ width:calc(100% - 2 * var(--page-edge))!important;max-width:none!important;margin-inline:auto!important;
+ box-sizing:border-box;padding:clamp(22px,3.8vw,64px)!important;
+ display:grid;grid-template-columns:1fr;gap:20px;border-radius:14px;
+}
+html body main .albumHistory>:is(h3,p,a,details){margin:0;min-width:0}
+html body main .albumHistory h3{font-size:clamp(34px,4.1vw,72px);line-height:1.04;text-wrap:balance}
+html body main .albumHistory p{max-width:68ch;font-size:clamp(16px,1.15vw,19px);line-height:1.6}
+html body main .albumHistory summary{font-size:clamp(22px,1.8vw,30px)}
+html body main .albumHistory>a{justify-self:start}
+@media(min-width:960px){
+ html body main>section.albumHistory{grid-template-columns:2fr 3fr;column-gap:5vw;align-items:start}
+ html body main .albumHistory>:not(h3){grid-column:2}
+ html body main .albumHistory h3{grid-row:1/5;grid-column:1}
+}
+
+html body #poll .topics{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+html body #poll .topics a.topicLink{display:inline-flex;align-items:center;justify-content:center;padding:15px 26px;background:#853e2b;color:#fff9ee;font:500 17px/1.35 var(--sans);border-radius:40px;text-decoration:none;transition:background .2s}
+html body #poll .topics a.topicLink:is(:hover,:focus-visible){background:#302019}
+@media(max-width:540px){html body #poll .topics a.topicLink{width:100%;box-sizing:border-box}}
+
+html body.inside main .fieldnote .seasonViews{position:relative;margin:0;min-height:360px;overflow:hidden;isolation:isolate;align-self:stretch}
+html body.inside main .fieldnote .seasonViews img{position:absolute;inset:0;width:100%;height:100%;min-height:0;max-height:none;object-fit:cover;opacity:0!important;transition:opacity 1.3s ease!important}
+html body.inside main .fieldnote .seasonViews img.visibleSeason{opacity:1!important;z-index:1}
+html body.inside main .seasonViews nav{position:absolute;inset:auto 0 0;z-index:2;display:flex;justify-content:center;gap:3px;padding:64px 0 22px;background:linear-gradient(transparent,#1c110acf)}
+html body.inside main .seasonViews button{background:transparent;color:white;font:500 clamp(13px,1.1vw,18px) var(--sans);padding:11px clamp(7px,1vw,18px);border:0;border-radius:32px;cursor:pointer}
+html body.inside main .seasonViews button[aria-pressed=true]{background:#fff0d9;color:#33231c}
+@media(max-width:800px){html body.inside main .fieldnote:has(.seasonViews){grid-template-columns:1fr}html body.inside main .fieldnote .seasonViews{min-height:0;aspect-ratio:1.26;width:100%}}
+
+html body.inside main #quiz article button[data-ok]{
+ background:#f4ead8!important;color:#302018!important;-webkit-text-fill-color:currentColor!important;
+ opacity:1!important;transition:background-color .2s!important;
+}
+html body.inside main #quiz article button[data-ok]:enabled:is(:hover,:focus-visible){
+ background:#efc58f!important;
+}
+html body.inside main #quiz article button[data-ok]:focus-visible{outline:3px solid #fff4dc!important;outline-offset:3px}
+html body.inside main #quiz article button[data-ok].bad{
+ background:#f3c4b4!important;color:#652516!important;
+}
+
+html body main section#salt-making{box-sizing:border-box;width:90%;margin-inline:auto;padding:0;color:#302019;background:#f6f1e7;scroll-margin-top:94px}
+html body main #salt-making :is(h2,h3,p,summary,a){color:#302019;text-align:left;letter-spacing:normal}
+html body main #salt-making h2{font:500 clamp(40px,5vw,82px)/1.07 var(--display);margin:0 0 24px;text-wrap:balance}
+html body main #salt-making p{font:450 clamp(16px,1.21vw,20px)/1.65 var(--sans);max-width:70ch;margin:0 0 1em}
+html body main #salt-making>p{font-size:clamp(18px,1.55vw,24px)}
+#salt-making .saltSteps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 5vw;margin:36px 0 20px}
+html body main #salt-making article{padding:0;margin:0;background:transparent;display:block}
+html body main #salt-making h3{font:500 clamp(30px,2.7vw,46px)/1.1 var(--display);margin:0 0 16px;color:#783721}
+html body main #salt-making :is(summary,a){cursor:pointer;color:#77321c;font-weight:650}
+#salt-making summary{margin-bottom:16px}
+@media(min-width:901px){#salt-making article:last-child{grid-column:1/-1;display:grid!important;grid-template-columns:1fr 1fr;column-gap:5vw}#salt-making article:last-child h3{grid-column:1/-1}}
+@media(max-width:900px){#salt-making .saltSteps{grid-template-columns:1fr;gap:14px}}
+html body main .storyPreview span{color:#74341f!important}
+html body.inside main .seasonViews nav{background:linear-gradient(transparent,#1e1009db 55%)!important}
+html body main .tm-frame span{background:linear-gradient(transparent,#211309dc 53%)!important;color:white!important}
+html body main .hero :is(em,p,.also),html body main #objects :is(.words,.pivot,.controls){text-shadow:0 1px 5px #1a100ad9,0 2px 18px #1a100abd}
+html body main #objects .controls button{background:#38251b!important;color:#ffebcd!important}
+html body main .hero{background-color:#39281d!important}
+html body main .hero::after{background:linear-gradient(180deg,#fff1d6b8 0%,#fff1d672 22%,#1b100973 46%,#1b1009a8 100%)!important}
+html body :is(form,#tm-form,#award) :is(input:not([type=checkbox],[type=radio],[type=range],[type=submit],[type=hidden]),textarea,select){background-color:#fffaf0!important;color:#2d1e15!important;-webkit-text-fill-color:#2d1e15!important}
+html body :is(form,#tm-form,#award) :is(input,textarea)::placeholder{color:#6a5648!important;-webkit-text-fill-color:#6a5648!important;opacity:1!important}
+
+html body.home>header:has(nav#primary):not(.floatingBar){background:linear-gradient(#fff0db9e,transparent)!important}
+html body.home>header:has(nav#primary):not(.floatingBar) .menuToggle[aria-expanded=true]{color:#362216!important}
+
+html body main #salt-day .moment details[open] p{font:450 clamp(16px,1.15vw,19px)/1.56 var(--sans);margin:14px 0;max-width:60ch}
+html body main #salt-day .dayStage:has(.now details[open]),html body main #salt-day .moment.now:has(details[open]){height:auto!important;max-height:none!important}
+html body main #salt-day .moment.now:has(details[open]) article{max-height:none!important;height:auto!important;overflow:visible!important}

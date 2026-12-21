@@ -1,0 +1,119 @@
+html body main :is(.hero .btn,.landscape-bars,.chapter-lines,#objects .pivot span,#objects .words .controls [data-step],#event>small,.journal>small:has(+.bill),.feature small,#booking>small){display:none!important}
+html body main .journal a.engrave{display:inline-flex!important;align-items:center;justify-content:center;gap:12px;padding:15px 23px!important;background:#fff2da!important;color:#442615!important;border:0!important;border-radius:4px!important;text-decoration:none!important;font:650 15px/1.3 var(--sans)!important;letter-spacing:0!important;transition:transform .4s,box-shadow .4s}
+html body main .journal a.engrave:hover{transform:translateY(-4px);box-shadow:0 10px 24px #291d1730}
+html body main .journal a.engrave:after{display:none!important}
+html body main .journal .feature a.engrave,html body main .journal .weekend a.engrave:last-child{background:#904125!important;color:#fff4dd!important}
+.journal :is(.archiveWood,.moment,.weekend){display:grid;grid-template-columns:1fr 1fr;position:relative;isolation:isolate;overflow:hidden}
+.journal .archiveWood{margin:clamp(48px,8vw,135px) 0;background:#eae0cb;color:#392516}
+.archiveWood>svg{position:absolute;width:44%;right:-18%;top:-20%;stroke:#996140;stroke-width:.7;opacity:.24;fill:none;z-index:-1}
+.archiveWood figure,.dayPic{margin:0;position:relative;min-height:420px;overflow:hidden}
+.journal :is(.archiveWood figure,.dayPic) img,.journal .weekend>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.archiveWood figure img{transform:scale(1.17);transform-origin:center bottom}
+.journal :is(.archiveWood,.moment,.weekend)>article{padding:clamp(30px,5vw,95px);align-self:center}
+html body .journal :is(.archiveWood,.weekend) h2{font:500 clamp(54px,5.6vw,105px)/.99 var(--display);margin:0 0 24px;letter-spacing:-.045em;color:inherit}
+.journal :is(.archiveWood,.weekend) em{font:400 1.08em var(--hand);color:#934827}
+.journal :is(.fieldNotes,.archiveWood,.moment,.weekend,#meetings) p{font:450 clamp(15px,1.15vw,20px)/1.62 var(--sans);color:inherit;margin:12px 0 20px;max-width:48ch}
+.archiveWood .years,.craftDay .hours{display:flex;gap:6%;margin:26px 0;border-bottom:1px solid #63351955}
+.journal :is(.years,.hours) button{font:500 clamp(27px,3vw,54px)/1.25 var(--display);background:none;color:#715d4b;border:0;padding:0 0 7px;cursor:pointer;border-radius:0;transition:color .4s}
+.journal :is(.years,.hours) button:is([aria-pressed=true],:hover){color:#9e3e1c;box-shadow:0 2px #9e3e1c}
+.journal :is(.archiveWood,.fieldNotes,.moment) h3{font:500 clamp(32px,3vw,56px)/1.03 var(--display);margin:0;letter-spacing:-.03em;color:inherit}
+.archiveWood article>a,.moment article>a{color:inherit;font:600 15px var(--sans);text-decoration:none;border:1px solid #92674c88;display:inline-block;padding:12px 18px;border-radius:30px}
+.craftDay .hours{justify-content:center;margin:0 0 20px}
+.journal .moment{background:#30251d;color:#fff3dd;grid-template-columns:55% 45%}
+.journal .moment h3{font-size:clamp(45px,5vw,86px)}
+.moment details{margin:26px 0;line-height:1.55}
+.moment summary{color:#f2c995;cursor:pointer;font:500 22px/1.3 var(--display)}
+@media(prefers-reduced-motion:no-preference){.dayPic img,.moment article,.findings>div{animation:appearWood .7s ease-out}@keyframes appearWood{from{opacity:.3;transform:translateY(8px)}}}
+html body main .journal #meetings>a{flex:0 0 100%;display:grid;grid-template-columns:52% 48%;grid-template-rows:1fr auto auto auto 1fr;padding:0;min-height:480px;align-items:center;overflow:hidden}
+html body main .journal #meetings>a img{grid-area:1/1/6/2;width:100%;height:100%;position:absolute;inset:0;aspect-ratio:auto;object-fit:cover}
+html body main .journal #meetings>a{position:relative}
+html body main .journal #meetings>a img{position:relative;min-height:100%;height:0}
+html body main .journal #meetings>a :is(strong,h3,p,b,span){grid-column:2;margin:0 10%;padding:0;position:static;background:none;color:inherit}
+html body main .journal #meetings>a strong{align-self:end;margin-top:40px;font:500 clamp(30px,3vw,55px)/1 var(--display)}
+html body main .journal #meetings>a span{margin-block:12px 24px}
+html body main .journal #meetings>a h3{font-size:clamp(36px,4vw,82px);line-height:1}
+html body main .journal #meetings>a p{margin-block:18px 26px}
+html body main .journal #meetings>a b{align-self:start;margin-bottom:40px;border:1px solid;padding:12px 19px;border-radius:32px}
+.journal .datestrip{gap:0;display:grid;grid-template-columns:repeat(6,1fr);margin:0;background:#eadfcf}
+.journal .datestrip button{font:500 clamp(20px,1.9vw,34px) var(--display);padding:16px 3px;border:none;transition:background .4s}
+.journal .datestrip button:is([aria-current=true],:hover){background:#88412a;color:#fff2da}
+.fieldNotes{display:grid;grid-template-columns:1.2fr 1fr;gap:32px 5%}
+.fieldNotes>a{display:grid;grid-template-columns:38% auto;gap:7%;align-items:center;color:inherit;text-decoration:none}
+.fieldNotes>a:first-child{grid-row:span 2;display:block}
+.fieldNotes a>div{overflow:hidden;height:100%;min-height:185px;position:relative}
+.fieldNotes a:first-child>div{height:auto;aspect-ratio:1.85;margin-bottom:25px}
+.fieldNotes img{position:absolute;width:100%;height:100%;object-fit:cover;transition:transform .9s}
+.fieldNotes a:hover img{transform:scale(1.06)}
+.journal .weekend{margin:clamp(60px,9vw,150px) 0 30px;background:#eadfce;grid-template-columns:46% 54%}
+.journal .weekend>img{grid-column:2}
+.weekend article{grid-column:1;grid-row:1}
+.weekend article>a{color:inherit;text-decoration:none}
+.weekend article>div{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+@media(max-width:900px){
+.journal :is(.archiveWood,.moment,.weekend,.fieldNotes){grid-template-columns:100%}
+.journal .weekend>img,.journal .weekend article{grid-column:1;grid-row:auto;position:relative}
+.journal .weekend>img,.archiveWood figure,.dayPic{min-height:0;aspect-ratio:1.55;height:auto}
+.journal :is(.archiveWood,.moment,.weekend)>article{padding:28px 6% 35px}
+.journal .datestrip{grid-template-columns:repeat(3,1fr)}
+html body main .journal #meetings>a{grid-template-columns:100%;grid-template-rows:auto auto auto auto 1fr auto;align-content:start}
+html body main .journal #meetings>a img{grid-area:1/1;aspect-ratio:1.75;height:auto;min-height:0}
+html body main .journal #meetings>a :is(strong,h3,p,b,span){grid-column:1;margin-inline:6%}
+html body main .journal #meetings>a strong{margin-top:24px}
+html body main .journal #meetings>a b{margin-bottom:26px}
+.fieldNotes>a{gap:5%}
+.journal .fieldNotes h3{font-size:29px}
+.journal .fieldNotes p{margin-bottom:0}
+.journal :is(.years,.hours) button{font-size:clamp(22px,6vw,32px)}
+}
+html body .journal .moment article>a{color:#fff3dd;border-color:#e4ba83}
+html body .journal .archiveWood figure{transform:none!important;padding:0;border:none}
+html body .journal .archiveWood figure img{transform:none!important;object-fit:contain!important;background:#30251d}
+html body .journal .weekend em{text-transform:none}
+html body main .journal #meetings>a :is(strong,h3,p,b,span){order:0}
+html body main .journal #meetings>a img{order:-1}
+html body main .journal #meetings>a span{display:block}
+html body main .journal #meetings>a h3{margin-top:8px}
+html body main .journal #meetings>a{grid-auto-flow:row}
+@media(max-width:900px){html body main .journal #meetings>a{grid-template-rows:auto auto auto auto 1fr auto}}
+
+
+.journal .moment .dayPic img{object-position:center 55%}
+.dayStage{display:grid;background:#30251d;overflow:hidden}
+.dayStage .moment{grid-area:1/1;min-width:0;opacity:0;visibility:hidden;transition:opacity 1.15s ease,visibility 0s 1.15s}
+.dayStage .moment.now{visibility:visible;opacity:1;transition-delay:0s;z-index:1}
+.dayStage .moment .dayPic img{animation:none;transform:scale(1.055);transition:transform 9s ease-out}
+.dayStage .moment.now .dayPic img{transform:scale(1)}
+.journal .craftDay .hours{border:0;align-items:center;gap:4px;width:fit-content;margin:0 auto 24px;padding:5px;background:#eadfce;border-radius:40px}
+.journal .craftDay .hours button{display:grid;place-items:center;box-shadow:none;padding:9px clamp(10px,2vw,34px);font:500 clamp(20px,2vw,34px)/1.1 var(--display);border-radius:40px;transition:background .6s,color .6s}
+.journal .craftDay .hours button[aria-pressed=true]{background:#793b24;color:#fff4df}
+.journal .craftDay .hours button.dayPause{padding:9px}
+html body main #objects .story small{display:none!important}
+html body main #objects .story>a{display:inline-flex;background:#edcca1;color:#422416;border:0;border-radius:30px;text-decoration:none;padding:11px 18px;font:600 14px var(--sans)}
+html body main #objects .story .controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;border:0;padding:0;margin-top:20px}
+html body main #objects .story .controls button[data-step]{width:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:9px 3px 12px;border:0!important;border-radius:12px;background:#ffffff0d;box-shadow:none;text-decoration:none!important;white-space:normal;line-height:1.04;font-size:18px;transition:background .35s}
+html body main #objects .story .controls button[data-step]:hover{background:#ffdeaa22}
+html body main #objects .story .controls button[data-step]:before{display:block;position:static;content:"";width:64px;height:46px;background:var(--mini) center/contain no-repeat;transform:none;opacity:1}
+html body main #objects .story :is(a,button[data-step]):after{display:none}
+@media(max-width:520px){.journal .craftDay .hours{gap:0}.journal .craftDay .hours button{font-size:clamp(16px,5vw,22px);padding:9px 2vw}}
+@media(prefers-reduced-motion:reduce){.dayStage .moment,.dayStage .moment .dayPic img{transition:none}}
+html body main .journal #finds.riverFinds{display:block;color:#352319;background:none;padding:0;margin:clamp(64px,9vw,155px) auto;overflow:visible}
+.riverFinds .bankTitle{display:flex;align-items:end;justify-content:space-between;gap:6%;margin-bottom:42px}
+html body main #finds.riverFinds h2{font:500 clamp(54px,6.6vw,116px)/.93 var(--display);letter-spacing:-.045em;margin:0;color:inherit}
+html body main #finds.riverFinds em{font:400 1.16em/1 var(--hand);color:#934827;text-transform:none}
+html body main #finds.riverFinds p{font:450 clamp(15px,1.14vw,19px)/1.62 var(--sans);margin:10px 0;color:#574639}
+#finds .bankTitle p{max-width:39ch;width:42%}
+.banks{display:grid;grid-template-columns:repeat(3,1fr);gap:3vw}
+.banks article:nth-child(2){margin-top:4vw}
+.bankView{position:relative;overflow:hidden;aspect-ratio:1.55;background:#dfcfb7;margin-bottom:23px}
+html body main #finds .bankView img{position:absolute;width:100%;height:124%;bottom:0;left:0;object-fit:cover;transition:scale 1s ease}
+html body main #finds article:first-child .bankView img{top:0;bottom:auto}
+.bankView:hover img{scale:1.04}
+html body main #finds .banks span{color:#934827;font:600 15px var(--sans);letter-spacing:.04em}
+html body main #finds .banks h3{font:500 clamp(32px,3.2vw,58px)/1.05 var(--display);letter-spacing:-.03em;color:inherit;margin:10px 0}
+html body main #finds a.bankRead{display:table;margin:32px auto 0;background:#713a25;color:#fff4df;text-decoration:none;border:0;border-radius:32px;padding:15px 25px;font:600 15px var(--sans)}
+html body main #finds a.bankRead:hover{background:#452719}
+@media(max-width:800px){.riverFinds .bankTitle{display:block;margin-bottom:24px}#finds .bankTitle p{width:auto;max-width:none}.banks{grid-template-columns:1fr;gap:25px}.banks article:nth-child(2){margin:0}.bankView{margin-bottom:16px}}
+
+html body main #finds .banks article{padding:0}html body main #finds .banks article:not(:first-child) .bankView img{height:145%;object-position:center bottom}
+
+html body main :is(.pause-landscape,.cover button.silent,.craftDay button.dayPause,#objects button.motion){display:none!important}

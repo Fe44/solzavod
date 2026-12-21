@@ -1,0 +1,57 @@
+html body:is(.inside,.edition) > header,
+html body main :where(section,article,div,figure,span,strong,nav,a,button,summary,h1,h2,h3,p,b,li,ol,ul,details,aside,blockquote):not(#game,#game *),
+html body #reservation :is(#schedule,header,button,a),html body .meeting :is(a,button,li,ol,p){border-style:none!important;text-decoration:none!important}
+html body :is(header,main,footer) a{text-decoration:none!important}
+html body header nav a:after,html body main .journalhead:before,html body main .tm-rail:before,html body main .chapter-lines,html body main .landscape-bars,html body main hr{display:none!important}
+html body main .journalhead{justify-content:space-between}
+html body:is(.inside,.edition)>header #primary a{transition:color .35s,background .35s,transform .35s}
+html body:is(.inside,.edition)>header #primary a:hover{transform:translateY(-2px)}
+html body.edition header #primary a[aria-current=page]{color:#712f20}
+html body.inside header #primary a[aria-current=page]{color:#ffdaa4}
+html body main .journal .datestrip{padding:10px 0;gap:6px}
+html body.edition .journal .datestrip button{border-radius:8px}
+html body.edition .journal .datestrip button[aria-current=true],html body.edition .journal .datestrip button:hover{background:#633027;color:#fff4df}
+html body.edition main .journal #meetings>a b{background:#f9e6c6;color:#4a281b;font-weight:650}
+html body main .links-strip{padding:10px 5% 30px;background:linear-gradient(#211713,#281912)}
+html body main .links-strip a{background:#ffffff08;border-radius:10px;transition:background .4s}
+html body main .links-strip a:hover{background:#ffffff14}
+html body main .links-strip a+a{margin-left:8px}
+html body main #objects .return,html body #reservation.enrol #dismiss{background:#f9e6c6!important;color:#44251c!important}
+html body.inside main :is(#path .card,#event .reserve-row,.fieldnote,.afterStory,.archiveLeaf,.split.story .program,#booking.tm,#quiz article,#news .card img,#gallery .album button),html body.edition main :is(.weekend,#salt-day,#meetings,.fieldNotes a>div,.bankView),html body main .bothBanks .glass{border-radius:10px;overflow:hidden}
+html body.inside main :is(#path .card,#event .reserve-row,.archiveLeaf,#booking.tm),html body.edition main :is(.weekend,#salt-day,#meetings){box-shadow:0 16px 40px #4f2c100b}
+html body.inside main #event .reserve-row>:is(.reserve,.btn){background:#ffefd2;color:#532b1b}
+html body.inside main #event .reserve-row:nth-of-type(3n)>:is(.reserve,.btn){background:#622d25;color:#fff4dc}
+html body.inside main #event .reserve-row>:is(.reserve,.btn):hover{background:#a25a36;color:white}
+html body.inside main #quiz article button:not(.bad):not(.good):not(:disabled){background:#ffffff12;color:#fff2df;padding:15px 20px;border-radius:9px}
+html body.inside main #quiz article button:not(.bad):not(.good):not(:disabled):hover{background:#f8e6c7;color:#412319}
+html body.inside main .quizMeter{gap:9px}
+html body.inside main .quizMeter i{flex:none;width:9px;height:9px;border-radius:50%}
+html body.inside main #news .card:first-child{padding:0;background:#eaddc8;overflow:hidden;border-radius:10px}
+html body.inside main #news .card:first-child .storyPreview{padding:28px 10% 28px 0}
+html body.inside main #news .card:first-child img{height:100%;object-fit:cover;border-radius:0}
+html body.inside main #timeline .dates button{font:500 clamp(22px,2.4vw,36px)/1 var(--display);padding:11px 20px;border-radius:30px;background:#e9ddc9}
+html body.inside main #timeline .dates button[aria-pressed=true]{background:#622e25;color:#ffefcf}
+html body.inside main #timeline .dates button[aria-pressed=true]:before{display:none}
+html body.inside main #timeline .dates{gap:9px}
+html body.inside main #timeline article:not([hidden]){overflow:hidden;border-radius:10px}
+html body #booking #tm-form :is(input,textarea),html body #reservation.enrol #tm-form :is(input,textarea,select){border:none!important;background:#fffdf6!important;box-shadow:0 4px 14px #53260508!important}
+html body #reservation.enrol[open]{border:none;box-shadow:0 34px 100px #1f0c0866;border-radius:14px}
+html body #reservation.enrol #schedule{margin-top:12px;padding:0}
+html body #reservation.enrol #saved-ticket #ticket-close{background:#e8d9bf;color:#45251b}
+html body main .tm-rail button[aria-pressed=true]{color:#813421}
+@media(min-width:901px){
+html body main .journal .banks article:nth-child(2){margin-top:3vw}
+html body main .journal .banks .bankView{aspect-ratio:1.42}
+html body main .journal .fieldNotes>a:first-child>div{aspect-ratio:1.68}
+}
+@media(max-width:850px){
+html body.inside main #news .card:first-child .storyPreview{padding:4px 24px 26px}
+html body main .links-strip a+a{margin:6px 0 0}
+html body main .links-strip a{padding:20px}
+html body.inside main #timeline .dates button{font-size:20px;padding:10px 14px}
+}
+@media(prefers-reduced-motion:no-preference){
+html body main :is(.bankRead,.engrave,.reserve,.btn,.walkLink,.travelRow a,.wayCopy h3,.storyPreview h3){transition:transform .4s ease,background-color .45s,color .45s}
+html body main :is(.bankRead,.reserve,.btn,.walkLink,.travelRow a):hover{transform:translateY(-3px)}
+html body main :is(.card:hover .storyPreview h3,.card:hover .wayCopy h3){transform:translateX(5px)}
+}
