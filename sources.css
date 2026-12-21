@@ -1,0 +1,25 @@
+html body #contact.simpleFoot .credits>details{flex:1;min-width:0}
+html body #contact.simpleFoot .credits>span{white-space:nowrap}
+#contact.simpleFoot .credits>details>summary{font:550 14px var(--sans);cursor:pointer;color:#ecd5b7}
+#contact.simpleFoot .sourceLibrary{margin:18px 0 6px;max-width:1180px;display:grid;gap:8px}
+html body #contact.simpleFoot .credits .sourceGroup{background:#35271f;padding:0 22px;border-radius:8px;max-width:none;width:100%;margin:0}
+html body #contact.simpleFoot .credits .sourceGroup summary{display:flex;align-items:center;justify-content:space-between;cursor:pointer;font:500 26px/1.2 var(--display);color:#fff1dc;list-style:none;padding:17px 0;margin:0}
+#contact.simpleFoot .sourceGroup summary::-webkit-details-marker{display:none}
+html body #contact.simpleFoot .credits .sourceGroup summary:before{display:none}
+html body #contact.simpleFoot .credits .sourceGroup summary:after{content:'+';font:400 23px var(--sans);color:#e1b580}
+html body #contact.simpleFoot .credits .sourceGroup[open] summary:after{content:'−'}
+#contact.simpleFoot .sourceGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 24px;padding:4px 0 24px}
+#contact.simpleFoot .modelRow{display:flex;gap:13px;align-items:center}
+#contact.simpleFoot .miniArt{width:62px;height:68px;flex-shrink:0;background:center/contain no-repeat}
+#contact.simpleFoot .lightSample{background:radial-gradient(circle,#fff6db,#d6a25f80 17%,transparent 60%)}
+#contact.simpleFoot .modelInfo{display:grid;gap:4px;font:400 13px/1.45 var(--sans);color:#d7c0ab}
+html body #contact.simpleFoot .sourceGrid a{font:550 15px/1.4 var(--sans);color:#fff2df}
+html body #contact.simpleFoot .sourceGrid a:hover{color:#efb473}
+html body #contact.simpleFoot .sourceGrid span a{font:inherit;color:#efc794}
+html body #contact.simpleFoot .sourceGrid .museumBy{grid-column:1/-1;font:500 14px var(--sans);color:#e8bc8f;margin:0}
+html body #contact.simpleFoot .sourceGrid .photoRef{font:450 14px/1.5 var(--sans);padding-left:16px;position:relative}
+#contact.simpleFoot .photoRef:before{content:'◆';position:absolute;left:0;top:5px;font-size:8px;color:#dfaf79}
+@media(max-width:980px){#contact.simpleFoot .sourceGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:660px){#contact.simpleFoot .sourceGrid{grid-template-columns:1fr}html body #contact.simpleFoot .credits{flex-wrap:wrap}html body #contact.simpleFoot .credits>details[open]{flex-basis:100%}html body #contact.simpleFoot .credits .sourceGroup{padding:0 14px}}
+
+html body footer#contact.simpleFoot .credits>details{max-width:none;width:auto}

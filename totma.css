@@ -1,0 +1,25 @@
+.tm a:not(.btn){color:var(--clay);text-decoration:underline;text-underline-offset:4px}.tm a.card{text-decoration:none;color:inherit}.tm-columns,#timeline article{display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:center}.dates{display:flex;flex-wrap:wrap;gap:8px;margin:25px 0}.dates button{background:#e8ddcb;color:var(--ink)}.tm [aria-pressed=true]{background:var(--clay);color:white}#timeline img{width:100%;height:330px;border-radius:20px}.tm-plan,#booking{background:#ede2ce;padding:30px;border-radius:22px}.tm-stop{min-height:145px}#tm-form{display:grid;grid-template-columns:2fr 1.4fr 1fr auto;gap:16px;align-items:end}#tm-form label{font-size:16px}#tm-form input,#resultText{display:block;width:100%;min-width:0;background:#fffdf9;padding:12px;border:1px solid #ad947a;border-radius:10px;font:inherit;color:#392921;margin-top:8px}#resultText{height:110px}.tools #shareAward,.tools #copyResult{color:#492e1d;background:#fffaf0}#booking p{max-width:820px}#news h3{font-size:30px}#visit .tm-link{display:inline-block}#tm-response{font-weight:bold}@media(max-width:1210px){header{flex-wrap:wrap}nav{order:3;overflow:auto;white-space:nowrap;gap:20px;width:100%;justify-content:space-between}#tm-form{grid-template-columns:1fr 1fr}}@media(max-width:760px){.tm-columns,#timeline article,#tm-form{grid-template-columns:minmax(0,1fr)}.tm-plan,#booking{padding:18px}.dates button{font-size:14px;padding:12px}#timeline img{height:215px}}
+#visit .tm-plan{padding:0;background:none;min-width:0}
+.tm-rail{display:flex;position:relative;margin:18px 0 15px;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.tm-rail:before{content:"";position:absolute;top:17px;left:8%;right:8%;border-top:1px dashed #aa8866}
+.tm-rail button,.tm-rail button[aria-pressed=true]{position:relative;background:transparent;color:#644f40;border-radius:4px;padding:0 2px;font:16px Georgia;max-width:40%}
+.tm-rail button span{display:block;width:36px;height:36px;line-height:34px;margin:0 auto 8px;border-radius:50%;border:1px solid #ac8565;background:#f8f4eb;font:15px/34px Georgia}
+.tm-rail button[aria-pressed=true] span{background:#913b21;color:white;border-color:#913b21}
+.tm-rail button[aria-pressed=true]{color:#923b23;font-weight:bold}
+.tm .tm-frame{position:relative;display:block;overflow:hidden;border-radius:16px}
+.tm-frame img{width:100%;height:clamp(240px,22vw,350px);object-fit:cover;transition:transform .5s}
+.tm-frame:hover img{transform:scale(1.035)}
+.tm-frame span{position:absolute;inset:auto 0 0;padding:60px 20px 20px;background:linear-gradient(transparent,#231407db);color:white;font:30px Georgia}
+.tm-stop p{font-size:16px;margin:12px 0;min-height:3em}
+@media(max-width:520px){.tm-rail button,.tm-rail button[aria-pressed=true]{font-size:14px}.tm-frame span{font-size:24px}}
+.tm-yandex{overflow:hidden;border-radius:20px;background:#e8ddcb}.tm-yandex iframe{display:block;width:100%;height:clamp(345px,44vw,520px);border:0}.tm-map-caption{font-size:15px;margin:12px 0 34px;color:#675647}
+
+.crumb,.footNav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:16px}
+.crumb{width:min(88%,1400px);margin:10px auto 34px;border-top:1px solid #d5c6b6;padding-top:22px;color:#745841}
+.crumb a,nav [aria-current]{color:var(--clay);font-weight:bold;text-decoration:underline;text-underline-offset:6px}
+.footNav{gap:26px;margin:12px 0 25px}.homeChoices{margin-top:-15px}.menuToggle{display:none}
+header nav{gap:1.35vw;font-size:15px}header .btn{padding:13px 18px}
+@media(min-width:1211px) and (max-width:1390px){header{width:95%;gap:10px}.brand{font-size:26px}header nav{gap:14px}}
+@media(max-width:900px){header{gap:12px}header .menuToggle{display:block;order:2;color:#87391e;background:transparent;padding:9px 0}header nav{display:none}header .menuToggle[aria-expanded=true]+nav{display:grid;grid-template-columns:1fr 1fr;gap:0;white-space:normal;margin-top:8px}header nav a{padding:13px 4px;border-top:1px solid #d5c6b6}header .btn{margin-left:auto}header .brand{font-size:22px}}
+@media(max-width:540px){header .btn{font-size:13px;padding:10px 12px}header .brand{font-size:19px}header{gap:6px}header .menuToggle{font-size:14px}}
+@media(max-width:390px){header .btn{order:4;width:100%;text-align:center}}
