@@ -71,7 +71,34 @@ root.replaceChildren(root.querySelector('summary'),areas)
  @keyframes arrive{from{opacity:0;transform:translateY(12px)}}
  @media(max-width:520px){section{right:12px;bottom:max(12px,env(safe-area-inset-bottom));width:calc(100vw - 24px);padding:19px;border-radius:17px}h2{font-size:28px}div button{font-size:13px}p{margin:11px 0 15px}}
  @media(prefers-reduced-motion:reduce){section{animation:none}}
- </style><section hidden role="region" aria-labelledby="cookieTitle"><header>${icon}<h2 id="cookieTitle">Карта и cookie</h2><button id="close" aria-label="Закрыть настройки">×</button></header><p>Яндекс Карты могут использовать cookie. Разрешите загрузить карту в разделе «Как добраться» или выберите маршрут по ссылке. Ваш выбор сохраним на 180 дней.</p><div><button id="no">Без карты</button><button id="yes">Разрешить карту</button></div></section>`
+ section{width:min(440px,calc(100vw - 32px));padding:25px 26px 24px;border-radius:22px;background:radial-gradient(ellipse at 0 0,#f6dfc4,transparent 46%),#fff9ee}
+ header{gap:11px}header>svg{flex:none;width:32px;height:36px}
+ h2{font-size:clamp(23px,6.6vw,32px);line-height:1.05;font-weight:600}
+ #close{padding:0;flex:none;width:30px;height:30px;border-radius:50%;background:#542d1710;color:#69462f;display:grid;place-items:center}
+ #close:hover{background:#542d1720}
+ p{margin:14px 0 20px;line-height:1.55}
+ .actions{gap:10px}.actions button{border-radius:14px}
+ .prefs{background:#f1e7d8;border-radius:16px;padding:16px;margin:17px 0 12px}
+ .prefs div{align-items:center;justify-content:space-between}
+ .prefs small{color:#71533e;font-size:12px}
+ .prefs p{font-size:13px;margin:5px 0 17px}
+ .prefs p:last-child{margin-bottom:0}
+ #allow{flex:none;width:46px;min-height:26px;height:26px;padding:3px;background:#847769;border-radius:30px}
+ #allow:before{content:'';display:block;width:20px;height:20px;border-radius:50%;background:#fffaf0;box-shadow:0 2px 4px #27120633;transition:transform .2s}
+ #allow[aria-checked=true]{background:#803d29}
+ #allow[aria-checked=true]:before{transform:translateX(20px)}
+ @media(max-width:520px){section{right:12px;width:calc(100vw - 24px);padding:19px 17px}header{gap:7px}header>svg{width:26px}p{margin:10px 0 16px}#close{width:26px;height:26px}}
+ @media(prefers-reduced-motion:reduce){#allow:before,button{transition:none}}
+ </style><section hidden role="region" aria-labelledby="cookieTitle"><header>${icon}<h2 id="cookieTitle">Мы используем cookie</h2><button id="close" aria-label="Закрыть"><svg width="14" height="14" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button></header>
+ <article id="intro"><p>Cookie помогают запомнить ваши настройки, чтобы при следующем визите не пришлось выбирать их заново.</p>
+ <div class="actions"><button id="settings">Настроить</button><button id="yes">Принять</button></div></article>
+ <article id="options" hidden><article class="prefs">
+ <div><strong>Сохранение выбора</strong><small>Всегда включено</small></div>
+ <p>Сайт запомнит ваш выбор на 180 дней в этом браузере.</p>
+ <div><strong>Яндекс Карты</strong><button id="allow" role="switch" aria-label="Яндекс Карты" aria-checked="false"></button></div>
+ <p>В разделе «Как добраться» загрузится интерактивная карта. Яндекс может использовать свои cookie. Если отключить карту, маршрут по ссылке останется доступен.</p></article>
+ <div class="actions"><button id="no">Только нужные</button><button id="save">Сохранить</button></div></article></section>`
+
  const box=ui.querySelector('section'),open=document.createElement('button')
  open.type='button';open.textContent='Настройки cookie'
  open.style.cssText='all:unset;display:inline-block;cursor:pointer;font:550 14px Manrope,Arial,sans-serif;color:#ecd5b7;padding:8px 0'
@@ -82,13 +109,26 @@ root.replaceChildren(root.querySelector('summary'),areas)
  let choice=''
  try{choice=document.cookie.split('; ').find(v=>v.startsWith(key+'='))?.split('=')[1]||''}catch{}
  let prior,placeholder
- function show(from){prior=from;box.hidden=false;if(from)ui.querySelector('#no').focus({preventScroll:true})}
+ const find=id=>ui.getElementById(id),toggle=find('allow')
+ function options(){
+  find('intro').hidden=true;find('options').hidden=false
+  find('cookieTitle').textContent='Настройки cookie'
+  toggle.setAttribute('aria-checked',String(choice==='yes'))
+  box.scrollTop=0;toggle.focus({preventScroll:true})
+ }
+ function show(from){
+  prior=from;box.hidden=false
+  if(from)options()
+ }
+ find('settings').onclick=options
+ toggle.onclick=()=>toggle.setAttribute('aria-checked',String(toggle.getAttribute('aria-checked')!=='true'))
+ find('save').onclick=()=>choose(toggle.getAttribute('aria-checked')==='true'?'yes':'no')
  function hide(){box.hidden=true;if(prior?.isConnected)prior.focus({preventScroll:true});prior=null}
  open.onclick=()=>show(open)
  if(frame){
   placeholder=document.createElement('div')
   placeholder.style.cssText='padding:clamp(28px,6vw,78px) 20px;text-align:center;background:#ebdfcb;color:#47291d;font:16px/1.55 Manrope,Arial,sans-serif'
-  placeholder.innerHTML=icon+'<div style="font:600 32px Estate,Georgia,serif;margin:10px 0">Варницы на карте</div>Чтобы увидеть карту, разрешите загрузку Яндекс Карт.<br><button type="button" style="border:0;border-radius:12px;background:#783b29;color:#fff8e9;cursor:pointer;font:600 15px Manrope,Arial;padding:14px 22px;margin-top:18px">Настройки cookie</button>'
+  placeholder.innerHTML=icon+'<div style="font:600 32px Estate,Georgia,serif;margin:10px 0">Варницы</div>Интерактивная схема отключена.<br><button type="button" style="border:0;border-radius:12px;background:#783b29;color:#fff8e9;cursor:pointer;font:600 15px Manrope,Arial;padding:14px 22px;margin-top:18px">Настройки cookie</button>'
   const btn=placeholder.querySelector('button');btn.onclick=()=>show(btn)
   frame.before(placeholder)
  }
