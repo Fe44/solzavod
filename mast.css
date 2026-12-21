@@ -128,3 +128,18 @@ html body.home>header:has(nav#primary):not(.floatingBar) .menuToggle[aria-expand
 html body main #salt-day .moment details[open] p{font:450 clamp(16px,1.15vw,19px)/1.56 var(--sans);margin:14px 0;max-width:60ch}
 html body main #salt-day .dayStage:has(.now details[open]),html body main #salt-day .moment.now:has(details[open]){height:auto!important;max-height:none!important}
 html body main #salt-day .moment.now:has(details[open]) article{max-height:none!important;height:auto!important;overflow:visible!important}
+
+/* Full-width sections follow the space available inside the page. */
+body:has(main>.journal) main {container-type:inline-size}
+html body main>.journal>:is(#kovda,.feature){
+ width:100cqi!important;max-width:none!important;margin-inline:calc(50% - 50cqi)!important;box-sizing:border-box
+}
+html body main .fieldNotes a,html body main .fieldNotes a>*{min-width:0;max-width:100%;overflow-wrap:anywhere}
+html body main .fieldNotes a>div{width:100%;min-height:0}
+html body main .fieldNotes a:not(:first-child)>div{min-height:185px}
+@media(max-width:480px){
+ html body main .fieldNotes>a{grid-template-columns:minmax(0,1fr);gap:14px;grid-row:auto}
+ html body main .fieldNotes a>div,html body main .fieldNotes a:not(:first-child)>div{aspect-ratio:1.65;height:auto;min-height:0;margin-bottom:0}
+ html body main .fieldNotes a:first-child>div{margin-bottom:14px}
+}
+
