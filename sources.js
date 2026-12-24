@@ -46,7 +46,7 @@ root.replaceChildren(root.querySelector('summary'),areas)
 
 
 ;(()=>{
- const key='solzavod_map_v1', days=180
+ const key='solzavod_consent_v2', days=180
  const frame=document.querySelector('.tm-yandex iframe[data-map-src]')
  const host=document.createElement('div')
  host.id='salt-privacy'
@@ -90,12 +90,13 @@ root.replaceChildren(root.querySelector('summary'),areas)
  @media(max-width:520px){section{right:12px;width:calc(100vw - 24px);padding:19px 17px}header{gap:7px}header>svg{width:26px}p{margin:10px 0 16px}#close{width:26px;height:26px}}
  @media(prefers-reduced-motion:reduce){#allow:before,button{transition:none}}
  </style><section hidden role="region" aria-labelledby="cookieTitle"><header>${icon}<h2 id="cookieTitle">Мы используем cookie</h2><button id="close" aria-label="Закрыть"><svg width="14" height="14" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button></header>
- <article id="intro"><p>Cookie помогают запомнить ваши настройки, чтобы при следующем визите не пришлось выбирать их заново.</p>
+ <article id="intro"><p>Мы запоминаем ваш выбор. С вашего согласия Яндекс Метрика собирает статистику посещений, а Яндекс Карты показывают маршрут. Эти сервисы используют cookie.</p>
  <div class="actions"><button id="settings">Настроить</button><button id="yes">Принять</button></div></article>
  <article id="options" hidden><article class="prefs">
  <div><strong>Сохранение выбора</strong><small>Всегда включено</small></div>
  <p>Сайт запомнит ваш выбор на 180 дней в этом браузере.</p>
- <div><strong>Яндекс Карты</strong><button id="allow" role="switch" aria-label="Яндекс Карты" aria-checked="false"></button></div>
+ <div><strong>Яндекс Карты и Метрика</strong><button id="allow" role="switch" aria-label="Яндекс Карты и Метрика" aria-checked="false"></button></div>
+ <p>Метрика передаёт Яндексу данные о посещениях и переходах по ссылкам. Вебвизор отключён.</p>
  <p>В разделе «Как добраться» загрузится интерактивная карта. Яндекс может использовать свои cookie. Если отключить карту, маршрут по ссылке останется доступен.</p></article>
  <div class="actions"><button id="no">Только нужные</button><button id="save">Сохранить</button></div></article></section>`
 
@@ -132,7 +133,21 @@ root.replaceChildren(root.querySelector('summary'),areas)
   const btn=placeholder.querySelector('button');btn.onclick=()=>show(btn)
   frame.before(placeholder)
  }
+ let started=false
  function render(){
+  if(choice==='yes' && !started && location.hostname==='fe44.github.io'){
+   started=true
+   window.ym=window.ym||function(){(window.ym.a=window.ym.a||[]).push(arguments)}
+   window.ym.l=Date.now()
+   const tag=document.createElement('script')
+   tag.async=true
+   tag.src='https://mc.yandex.ru/metrika/tag.js?id=115496569'
+   document.head.append(tag)
+   window.ym(115496569,'init',{ssr:true,webvisor:false,clickmap:false,trackLinks:true,accurateTrackBounce:true,referrer:document.referrer,url:location.href})
+  }else if(started && choice!=='yes'){
+   window.ym(115496569,'destruct')
+   started=false
+  }
   if(!frame)return
   const allowed=choice==='yes'
   placeholder.hidden=allowed;placeholder.style.display=allowed?'none':'block'
